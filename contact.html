@@ -329,6 +329,46 @@
         width: 100%;
       }
     }
+     header nav,
+        header nav .brand-logo {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !important;
+        }
+
+        header nav .brand-logo {
+            font-size: 2.1rem !important;
+            font-weight: 400 !important;
+            white-space: nowrap !important;
+        }
+
+        header nav .brand-logo i.material-icons {
+            font-size: 24px !important;
+            margin-right: 15px !important;
+        }
+
+        @media only screen and (min-width: 993px) {
+            header nav .nav-wrapper.container {
+                width: 90% !important;
+                max-width: 1280px !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: space-between !important;
+            }
+
+            header nav .brand-logo {
+                position: static !important;
+                transform: none !important;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            header nav .brand-logo {
+                font-size: 1.65rem !important;
+            }
+
+            header nav ul a {
+                padding: 0 10px !important;
+            }
+        }
   </style>
 </head>
 
