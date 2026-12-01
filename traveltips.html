@@ -28,50 +28,9 @@
             $(document).ready(function () {
                 $(".sidenav").sidenav();
                 $(".parallax").parallax();
+                $(".collapsible").collapsible();
             });
         </script>
-    <style>
-         header nav,
-        header nav .brand-logo {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !important;
-        }
-
-        header nav .brand-logo {
-            font-size: 2.1rem !important;
-            font-weight: 400 !important;
-            white-space: nowrap !important;
-        }
-
-        header nav .brand-logo i.material-icons {
-            font-size: 24px !important;
-            margin-right: 15px !important;
-        }
-
-        @media only screen and (min-width: 993px) {
-            header nav .nav-wrapper.container {
-                width: 90% !important;
-                max-width: 1280px !important;
-                display: flex !important;
-                align-items: center !important;
-                justify-content: space-between !important;
-            }
-
-            header nav .brand-logo {
-                position: static !important;
-                transform: none !important;
-            }
-        }
-
-        @media (max-width: 1200px) {
-            header nav .brand-logo {
-                font-size: 1.65rem !important;
-            }
-
-            header nav ul a {
-                padding: 0 10px !important;
-            }
-        }
-        </style>
     </head>
 
     <body>
@@ -294,6 +253,66 @@
                         </div>
                     </div>
                 </div>
+            </section>
+
+            <!-- Interactive FAQ Section (Materialize Collapsible) -->
+            <section class="section">
+                <h4 class="center-align" style="margin-bottom: 25px">Frequently Asked Questions</h4>
+                <ul class="collapsible popout">
+                    <li class="active">
+                        <div class="collapsible-header">
+                            <i class="material-icons teal-text">flight_takeoff</i>
+                            <strong>Do I need a visa or travel authorization to visit Ireland?</strong>
+                        </div>
+                        <div class="collapsible-body">
+                            <span>
+                                US, Canadian, EU, and UK citizens do not need a visa for short tourist stays (up to 90
+                                days) in the Republic of Ireland. However, if you plan to cross into
+                                <strong>Northern Ireland</strong> (part of the UK), non-UK/Irish travelers may need a UK
+                                Electronic Travel Authorisation (ETA).
+                            </span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="collapsible-header">
+                            <i class="material-icons teal-text">credit_card</i>
+                            <strong>Is cash widely needed, or are cards accepted everywhere?</strong>
+                        </div>
+                        <div class="collapsible-body">
+                            <span>
+                                Contactless cards and mobile payments (Apple Pay/Google Pay) are accepted almost
+                                everywhere, including buses, pubs, and small cafés. Keep €20–€50 in cash on hand for
+                                rural parking meters, small tips, or remote island ferries.
+                            </span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="collapsible-header">
+                            <i class="material-icons teal-text">directions_car</i>
+                            <strong>Can I drive in Ireland with my regular driver's license?</strong>
+                        </div>
+                        <div class="collapsible-body">
+                            <span>
+                                Yes, valid US, Canadian, UK, and EU driver's licenses are accepted for up to 12 months.
+                                Keep in mind that rental cars default to manual transmission, book an automatic several
+                                months ahead if needed.
+                            </span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="collapsible-header">
+                            <i class="material-icons teal-text">sim_card</i>
+                            <strong>Will my phone work, or should I get an eSIM?</strong>
+                        </div>
+                        <div class="collapsible-body">
+                            <span>
+                                Most US carriers charge $10–$12/day for international roaming. Purchasing an
+                                international data eSIM (such as Airalo or Vodafone Ireland) before departure is much
+                                cheaper and works across both the Republic of Ireland and Northern Ireland.
+                            </span>
+                        </div>
+                    </li>
+                </ul>
             </section>
 
             <!-- Video Section -->
